@@ -1,0 +1,30 @@
+body
+{
+   background-color:hotpink;
+   font-family: Arial;
+   text-align: center;
+}
+/*styling of heading*/
+h1
+{
+    color: antiquewhite;
+    font-size: 20px;
+}
+/*styling of paragraph*/
+p{
+color: rgb(215, 9, 9);
+font-size: 50px;
+background-color: rgb(210, 210, 22);
+}
+/* styling of h2*/
+h2
+{
+    color: chartreuse;
+}
+/*styling of button tag*/
+button
+{
+    background-color: coral;
+    color: darkblue;
+    border: none;
+}
